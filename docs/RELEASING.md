@@ -54,7 +54,7 @@ Each release gets a record holding:
 
 Release tags in git are signed.
 
-Publishing a release on GitHub announces it in the Alopex Discord's announcements channel (`.github/workflows/discord-release.yml`), once the organization's owner has set the `DISCORD_WEBHOOK_RELEASES` secret.
+Publishing a release on GitHub announces it in the Alopex Discord's announcements channel (`.github/workflows/discord-release.yml`), once an owner of the organization has set the `DISCORD_WEBHOOK_RELEASES` secret.
 
 ## Channels
 

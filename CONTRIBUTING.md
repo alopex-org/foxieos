@@ -97,6 +97,7 @@ Someone other than the author reviews every change.
 - **Objections.**
   A maintainer's review that asks for changes, and still stands after the author has answered, stops the merge until the disagreement is settled ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#settling-a-disagreement)).
   Only the maintainer who wrote it withdraws it.
+- **The organization's owners are exempt** from the approvals and the waiting times above: an owner may merge a pull request, their own included, without them ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#the-organizations-owners)).
 - **Members still review** each other's changes and the maintainers' own, and their comments are answered before merging.
   A member's approval doesn't count toward merging, but GitHub still records it on the pull request.
 - **Docs, automatic checks and branding** may be reviewed by the reviewer with the help of a coding agent; the reviewer answers for that review as for their own.
@@ -114,15 +115,15 @@ A person must read every change to these sensitive areas:
 These rules, called a ruleset, protect `main`:
 
 - every change arrives through a pull request; nobody pushes to `main` directly;
-- a maintainer other than the author approves the pull request (only the maintainers have write access);
+- a maintainer other than the author approves the pull request (only the maintainers and the organization's owners have write access);
 - pushing new commits cancels earlier approvals;
 - every review comment thread is resolved before merging;
 - the DCO check passes;
 - the history stays one straight line: pull requests are merged by rebasing, so each commit lands on `main` as written, and rewriting or deleting `main` is blocked;
-- the organization's owner can override these rules on a pull request, but only in an emergency (`main` is broken, or a security problem can't wait), and never to merge their own pull request without another maintainer's approval ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#the-organizations-owner)).
+- the organization's owners can override these rules on a pull request, because the approval rules don't apply to them ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#the-organizations-owners)).
   Every override is recorded in the ruleset's history.
 
-A second ruleset covers tags: only the organization's owner creates, moves or deletes a tag, so only the owner publishes a release.
+A second ruleset covers tags: only the organization's owners create, move or delete a tag, so only they publish a release.
 
 In the pull request, list the commands you ran and what happened: what passed, what failed (with a short excerpt of the output) and what you skipped.
 
