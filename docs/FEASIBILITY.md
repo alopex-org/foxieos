@@ -15,7 +15,7 @@ Technical words are explained in the [glossary](GLOSSARY.md).
 
 ## Summary
 
-- **The device is partly decided:** a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, on a Linux distribution for now (confirmed at the founding meeting on 2026-11-24).
+- **The device is partly decided:** a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, on a Linux distribution for now (confirmed at the founding meeting on 2026-11-24).
   Its main board is undecided, and it decides which distributions run well ([What FoxieOS has to fit](#what-foxieos-has-to-fit)).
 - **The distributions found so far** are Debian (and Raspberry Pi OS), Alpine Linux and Nura ([Possible bases](#possible-bases)).
   Task T2 compares them once the requirements exist.
@@ -38,7 +38,7 @@ Sources: [Wikipedia: Cyberdeck][wiki-cyberdeck], [Hackaday 2022 contest][had-202
 
 What FoxieOS must do depends on decisions that are open in both projects:
 
-- **In Alopex:** the cyber-deck is user-serviceable and portable (confirmed 2026-11-24), with LoRa and Wi-Fi, pocket-sized if possible; the LoRa radio was decided there on 2026-11-21, and which network it runs is Alopex's decision D4.
+- **In Alopex:** the cyber-deck is user-serviceable and portable (confirmed 2026-11-24), with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible; the LoRa radio was decided there on 2026-11-21, and which network it runs is Alopex's decision D4.
   Still open: its screen and controls, its other radios, its power, its case, and above all its main board ([Alopex: what is undecided](https://github.com/alopex-org/alopex/blob/main/docs/CYBERDECK.md#what-is-undecided)).
   The main board decides which distributions run well on it.
 - **In FoxieOS:** its own requirements (task T1), such as how it is updated, how the data on it is protected, and how long each release is supported.

@@ -11,7 +11,7 @@ Never copy anything from them into a commit, pull request or issue.
 
 FoxieOS is the planned operating system for the Alopex cyber-deck, a portable computer that the separate Alopex hardware project works toward.
 It was planned as a version of Android on LineageOS; the founding meeting on 2026-11-24 decided that it is no longer a fork of AOSP or LineageOS, and that it is built on a Linux distribution for now.
-The meeting also confirmed the cyber-deck: user-serviceable and portable, with LoRa and Wi-Fi, pocket-sized if possible.
+The meeting also confirmed the cyber-deck: user-serviceable and portable, with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible.
 Nothing else is decided: which distribution (roadmap decision D10), how FoxieOS updates and is secured, its interface, and the cyber-deck's main board and other parts are all open.
 Don't write any of these as decided, or assume one from earlier documents or drafts; list options instead.
 It is in the planning phase: nothing is built yet.
