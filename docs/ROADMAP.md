@@ -9,7 +9,7 @@ Technical words are explained in the [glossary](GLOSSARY.md).
 - **Done:** task T0, setting up this repository and its docs, on 2026-11-20.
 - **Decided at the founding meeting, 2026-11-24:** FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, built on a Linux distribution for now, and is no longer a fork of AOSP or LineageOS for phones ([DESIGN.md](DESIGN.md#a-cyber-deck-not-an-android-fork)).
   Which distribution is open, and so is the rest of the software; the cyber-deck's main board and most parts are open in Alopex.
-  Decisions D1, D5 and D6 applied only to Android, and are withdrawn; the tasks and checks are numbered afresh, and a maintainer closes the GitHub issues of the old ones.
+  Decisions D1, D5 and D6 applied only to Android, and are withdrawn; the tasks and checks are numbered afresh, and the GitHub issues of the old ones are closed.
 - **Founding meeting, 2026-11-24:** the members chose the maintainer, and confirmed the direction above and decision D3 (GitHub); the other proposals in [DESIGN.md](DESIGN.md#key-decisions) stay proposals ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#the-founding-meeting)).
 - **Maintainers, 2026-11-26:** the maintainer chosen at the meeting appointed two more, @evansyrsiris and @Leandros64, as the meeting foresaw ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#maintainers)).
 - **Next:** task T1, FoxieOS's requirements.
@@ -317,9 +317,13 @@ The first test release.
 
 ## Order of the critical work
 
-The longest chain of work, where each step waits for the one before:
+The longest chains of work, where each step waits for the one before:
 
-T1 → T2 → D10 → D2 → T3 → T4 → T5 → T7 → T8 → T9 → T13.
+- T1 → T2 → D10 → D2 → T3 → T4;
+- then two chains at the same time: T4 → T5 and T6 → T7, and T4 → T8 → T9;
+- both meet in T13, the first alpha.
+
+Other steps wait on decisions too:
 
 - Alopex's decision D1 (the main board) is needed before D10 and D12.
 - Tasks T11 and T12 wait on decision D9, and T12 on a cyber-deck from Alopex.
@@ -336,7 +340,7 @@ T1 → T2 → D10 → D2 → T3 → T4 → T5 → T7 → T8 → T9 → T13.
 Each check is a short task to confirm a fact.
 Do it before the task that relies on it (shown by →), then update the docs that carry the ⚠.
 
-1. **C1, build size and time** (→ T3, T4).
+1. **C1, build size and time** (measured in T4; → buying or renting a build computer, decision D2).
    The disk, memory and time a full build of the chosen base needs.
 2. **C2, the secure-boot key** (→ D9, T11).
    From the chosen board maker's security documentation: whether the board has secure boot, what exactly the key written into the chip signs, whether a second key can ever be added, and what an owner can still do with a fused board.
