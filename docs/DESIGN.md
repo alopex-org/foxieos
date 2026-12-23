@@ -7,7 +7,7 @@ Technical words are explained in the [glossary](GLOSSARY.md).
 
 ## In short
 
-- FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, and no longer a fork of AOSP or LineageOS for phones (decided at the founding meeting on 2026-11-24).
+- FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, and no longer a fork of AOSP or LineageOS for phones (decided at the founding meeting on 2026-11-24).
 - For now, it is built on a Linux distribution; which one is open (roadmap decision D10), and so are how it updates, how it is secured, and what it looks like.
 - The cyber-deck's main board, screen and controls, power and case are Alopex's open decisions, and FoxieOS adapts to them.
 - The first steps are requirements, then a comparison of the distributions, then a choice (decision D10).
@@ -16,7 +16,7 @@ Technical words are explained in the [glossary](GLOSSARY.md).
 
 ## Purpose
 
-FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible.
+FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible.
 Whatever else it does, it runs the cyber-deck's LoRa radio and Wi-Fi, and lets the owner service the device, software included; what that means in detail is task T1.
 
 FoxieOS does **not**:
@@ -51,7 +51,7 @@ Each decision says what was chosen, why, and what was turned down.
 
 Decided at the founding meeting, 2026-11-24.
 
-- **What:** FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, and is no longer a fork of AOSP or LineageOS for phones.
+- **What:** FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, and is no longer a fork of AOSP or LineageOS for phones.
   For now, it is built on a Linux distribution; which one is open (decision [D10](ROADMAP.md#d10-base)).
   "For now" leaves room to revisit the choice of Linux later.
 - **Why:** the members confirmed it at the founding meeting; its reasons aren't written down here yet.

@@ -2,7 +2,7 @@
 
 ![FoxieOS logo](branding/foxieos-logo.png)
 
-FoxieOS is the planned operating system for the Alopex cyber-deck: a user-serviceable, portable computer with LoRa and Wi-Fi, pocket-sized if possible, that the [Alopex](https://github.com/alopex-org/alopex) hardware project works toward.
+FoxieOS is the planned operating system for the Alopex cyber-deck: a user-serviceable, portable computer with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, that the [Alopex](https://github.com/alopex-org/alopex) hardware project works toward.
 For now, FoxieOS is built on a Linux distribution; which one is undecided.
 
 **Status: planning.**

@@ -7,7 +7,7 @@ Technical words are explained in the [glossary](GLOSSARY.md).
 ## Where things stand
 
 - **Done:** task T0, setting up this repository and its docs, on 2026-11-20.
-- **Decided at the founding meeting, 2026-11-24:** FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, built on a Linux distribution for now, and is no longer a fork of AOSP or LineageOS for phones ([DESIGN.md](DESIGN.md#a-cyber-deck-not-an-android-fork)).
+- **Decided at the founding meeting, 2026-11-24:** FoxieOS is the operating system for the Alopex cyber-deck, a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, built on a Linux distribution for now, and is no longer a fork of AOSP or LineageOS for phones ([DESIGN.md](DESIGN.md#a-cyber-deck-not-an-android-fork)).
   Which distribution is open, and so is the rest of the software; the cyber-deck's main board and most parts are open in Alopex.
   Decisions D1, D5 and D6 applied only to Android, and are withdrawn; the tasks and checks are numbered afresh, and the GitHub issues of the old ones are closed.
 - **Founding meeting, 2026-11-24:** the members chose the maintainer, and confirmed the direction above and decision D3 (GitHub); the other proposals in [DESIGN.md](DESIGN.md#key-decisions) stay proposals ([governance](https://github.com/alopex-org/.github/blob/main/GOVERNANCE.md#the-founding-meeting)).
@@ -179,7 +179,7 @@ What FoxieOS must do.
 
 - Write `docs/REQUIREMENTS.md` as a draft for the maintainers: what FoxieOS must do, each requirement with its reason and source.
   Where the members disagree, list the options instead of choosing one.
-- Start from what is decided: a user-serviceable cyber-deck, with LoRa and Wi-Fi, on a Linux distribution.
+- Start from what is decided: a user-serviceable cyber-deck, with LoRa, Wi-Fi and hardware kill switches, on a Linux distribution.
 - Work from Alopex's requirements for the cyber-deck ([its task T1](https://github.com/alopex-org/alopex/blob/main/docs/ROADMAP.md#t1-hardware-requirements)), and ask the questions Alopex leaves to the software, for example:
   - what user-serviceable means for the software: how the owner can reinstall, repair or change it;
   - what FoxieOS offers for the LoRa radio and Wi-Fi;
