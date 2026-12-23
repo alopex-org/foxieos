@@ -349,4 +349,4 @@ Do it before the task that relies on it (shown by →), then update the docs tha
 4. **C4, legal advice before any sale** (→ before FoxieOS, or a device with it, is sold; maintainers only).
    Whether selling a cyber-deck with FoxieOS makes the seller a manufacturer under the EU's Cyber Resilience Act and other product rules, and what that requires ([FEASIBILITY.md](FEASIBILITY.md#obligations-once-money-is-involved)).
 
-[gh-hardening]: https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions
+[gh-hardening]: https://docs.github.com/en/actions/reference/security/secure-use

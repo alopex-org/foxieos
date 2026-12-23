@@ -220,11 +220,11 @@ All checked on 2026-11-23, except [Regulation and business](#regulation-and-busi
 [cra]: https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng
 [cra-guidance]: https://eur-lex.europa.eu/eli/C/2026/6013
 [ec-ecodesign]: https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en
-[gh-billing]: https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions
-[gh-hardening]: https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions
+[gh-billing]: https://docs.github.com/en/billing/concepts/product-billing/github-actions
+[gh-hardening]: https://docs.github.com/en/actions/reference/security/secure-use
 [gh-plans]: https://docs.github.com/en/get-started/learning-about-github/githubs-plans
 [gh-protected]: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
-[gh-self-hosted]: https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners
+[gh-self-hosted]: https://docs.github.com/en/actions/concepts/runners/self-hosted-runners
 [graphene-donate]: https://grapheneos.org/donate
 [had-2022]: https://hackaday.com/2022/08/08/load-your-icebreakers-the-2022-cyberdeck-contest-is-here
 [had-2022-results]: https://hackaday.com/2022/10/13/2022-cyberdeck-contest-picking-the-best-of-the-best
