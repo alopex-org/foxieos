@@ -66,7 +66,7 @@ Don't add a step that only one agent's own tools can perform.
 - a step touches release keys or the signing host, or would publish something (an OTA upload, a domain, a new repository, an announcement);
 - a ⚠ command behaves differently from the docs (report what happened, and don't improvise on device-level steps);
 - a test layer fails and the fix needs a patch to the base system or another upstream project;
-- disk use would exceed the space task T1 measured, or a job would run longer than about 6 hours.
+- disk use would exceed the space task T4 measured (check C1), or a job would run longer than about 6 hours.
 
 ## Sign-off
 
