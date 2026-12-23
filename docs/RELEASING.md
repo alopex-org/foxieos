@@ -10,7 +10,7 @@ This page holds the rules proposed to apply whatever the base, carried over from
 ## In short
 
 - Every release is **signed** with a secret release key, so a device installs only genuine FoxieOS releases.
-- Only **the maintainers** create the release keys and signs releases, on a separate offline computer, the signing host.
+- Only **the maintainers** create the release keys and sign releases, on a separate offline computer, the signing host.
   Nobody else handles the release keys.
   Scripts are written and tested with practice keys (dev keys) that never sign anything published.
 - Each release is **checked** after signing, then reaches people in three steps: `testing`, `beta`, then `stable`.

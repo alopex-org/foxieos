@@ -11,7 +11,7 @@ while IFS='|' read -r name color description; do
   [[ -z $name || $name == '#'* ]] && continue
   gh label create "$name" --repo "$repo" --color "$color" --description "$description" --force
 done <<'EOF'
-# Who does the work (docs/ROADMAP.md, "How to read this file").
+# Who does the work (docs/ROADMAP.md, "How to read this page").
 who: code|0e8a16|A change in a pull request; anyone can do it, including a coding agent
 who: hands-on|fbca04|Runs on the build host, a board or the cyber-deck; a maintainer runs or approves each step
 who: maintainer|d93f0b|Keys, accounts, purchases and publishing; the maintainers only
